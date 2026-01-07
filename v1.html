@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @media print {
+        body {
+          background: none;
+          padding: 0;
+        }
+        .print-container {
+          box-shadow: none;
+          border: 1px solid #000;
+          margin: 0;
+        }
+        .no-print {
+          display: none;
+        }
+        @page {
+          size: A4;
+          margin: 0;
+        }
+      }
+      .a4-page {
+        width: 210mm;
+        height: 297mm;
+        padding: 8mm;
+        margin: auto;
+        background: white;
+        position: relative;
+        font-family: "Times New Roman", Times, serif;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 py-10">
+    <div class="flex justify-center mb-6 no-print">
+      <button
+        onclick="window.print()"
+        class="bg-blue-800 hover:bg-blue-900 text-white font-bold py-2 px-8 rounded shadow-lg transition"
+      >
+        Print Official Document
+      </button>
+    </div>
+
+    <div class="a4-page print-container shadow-2xl border border-gray-300">
+      <div class="border-[3px] border-blue-900 h-full w-full p-2 flex flex-col">
+        <div
+          class="flex justify-between items-center border-b-2 border-blue-900 pb-2 mb-2"
+        >
+          <div
+            class="w-20 h-20 border-2 border-dashed border-gray-300 flex items-center justify-center text-center"
+          >
+            <span class="text-[9px] text-gray-400 font-sans"
+              >DDS<br />LOGO</span
+            >
+          </div>
+
+          <div class="text-center flex-1">
+            <h1 class="text-blue-900 font-bold text-xl uppercase">
+              DDS Xaf/Horumarinta Maqaalooyinka & Dhishmaha
+            </h1>
+            <p class="text-md font-bold">የሶ/ክ/መ የከተማ ልማትና ኮንስትራክሽን ቢሮ</p>
+          </div>
+
+          <div
+            class="w-20 h-20 border-2 border-dashed border-gray-300 rounded-full flex items-center justify-center text-center"
+          >
+            <span class="text-[9px] text-gray-400 font-sans"
+              >MUNICIPAL<br />LOGO</span
+            >
+          </div>
+        </div>
+
+        <div class="flex justify-between items-start mb-2 px-2">
+          <div
+            class="w-16 h-16 border border-black bg-gray-50 flex items-center justify-center"
+          >
+            <span class="text-[8px] text-gray-400">QR Code</span>
+          </div>
+          <div
+            class="text-right border-2 border-red-100 p-1 rounded bg-red-50 text-[11px]"
+          >
+            <p class="font-bold">
+              Seri No/ሴሪ ቁጥር: <span class="text-red-600">GO/59665/2018</span>
+            </p>
+            <p>Number: <span class="font-bold">GO//14274</span></p>
+            <p>Date: <span class="font-bold">14/02/2018</span></p>
+          </div>
+        </div>
+
+        <div class="text-center mb-4">
+          <h2 class="font-bold text-sm uppercase">
+            MAAMULKA MAGAALDA GODEY / የጎዴ ከተማ አስተዳደር
+          </h2>
+          <h3 class="font-bold text-[13px] text-gray-800">
+            WARQADA XUJADDA KUMEELGAADHKA EE KIRADA DHULKA MAGAALADA
+          </h3>
+          <p class="text-[12px] font-semibold italic">
+            የከተማ ቦታ የኪራይ ይዞታ ማረጋገጫ ጊዜያዊ የምስክር ወረቀት
+          </p>
+        </div>
+
+        <div class="text-[11px] leading-relaxed mb-4 px-4 text-justify">
+          <p class="mb-2">
+            Sida uu dhigayo bayaanka JFDI ee kirada dhulka ee tirsigiisu yahay
+            721/2004 & xeer nidaameedka dib loohabeeyay ee kira kuhaysiga dhulka
+            magaalada DDS tirsigiisu yahay 134/2005 sida ku cad waxaa mudane /
+            marwo
+            <span class="font-bold underline text-blue-900"
+              >Cabdi Qaalib Cismaan</span
+            >. Waxaa si kumeelgaadh ah loosiiyay lahaanshaha isticmalka dhulka
+            si waafaqsan nidaamka kirada dhulka.
+          </p>
+          <p class="italic text-gray-700">
+            የኢ.አ.ደ.ሪ የከተማ ቦታ በሊዝ ለመያዝ እንድገኝ በወጣው አዋጅ ቁጥር 721/2004 እና የሶማሌ ክልል
+            መንግስት የተሻሻለውን ደንብ የከተማ ቦታን በመያዝ በቁጥር 134/2005 መሰረት ለአቶ/ወሮ
+            <span class="font-bold underline">Cabdi Qaalib Cismaan</span>
+            የተመለከተውን የከተማ ይዞታ በሊዝ ለመያዝ ይህን ጊዜያዊ የይዞታ ማረጋገጫ የምስክር ወረቀት ተሰጥቷቸዋል።
+          </p>
+        </div>
+
+        <div class="grid grid-cols-12 gap-0 border-2 border-black flex-grow">
+          <div
+            class="col-span-7 border-r-2 border-black relative p-4 flex flex-col"
+          >
+            <div class="absolute left-2 top-2 text-center">
+              <span class="text-blue-900 font-black text-xl">N</span>
+              <div class="text-blue-700 text-2xl">↑</div>
+            </div>
+
+            <div class="flex-grow flex items-center justify-center">
+              <div
+                class="relative w-64 h-48 border-2 border-dashed border-gray-400 rotate-12 bg-pink-50/30 flex items-center justify-center"
+              >
+                <div
+                  class="w-40 h-32 bg-pink-300 border-2 border-black flex items-center justify-center relative shadow-md"
+                >
+                  <span class="absolute -top-6 right-2 text-[10px] font-bold"
+                    >17m</span
+                  >
+                  <span
+                    class="absolute -left-10 top-1/2 -translate-y-1/2 text-[10px] font-bold"
+                    >27m</span
+                  >
+                  <span class="absolute -bottom-6 left-2 text-[10px] font-bold"
+                    >17m</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="absolute bottom-4 right-4 w-32 h-32 border-4 border-blue-600 border-double rounded-full flex items-center justify-center rotate-[-15deg] opacity-40"
+            >
+              <div class="text-blue-800 text-[10px] font-bold text-center">
+                DAWLADA DEEGAANKA SOOMAALIDA<br />M.M. GODEY<br />STAMP
+                PLACEHOLDER
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-5 text-[10px] flex flex-col">
+            <table class="w-full border-collapse">
+              <tr class="border-b border-black">
+                <td class="p-1 font-bold bg-gray-100">Map Number:</td>
+                <td class="p-1 font-bold">(GO//14203)</td>
+              </tr>
+              <tr class="border-b border-black">
+                <td class="p-1 font-bold bg-gray-100">Date map issued:</td>
+                <td class="p-1">07/02/2018</td>
+              </tr>
+            </table>
+
+            <div
+              class="bg-gray-200 font-bold p-1 text-center border-b border-black"
+            >
+              XY COORDINATE
+            </div>
+            <table class="w-full text-[9px] border-collapse">
+              <tr class="bg-gray-100 font-bold border-b border-black">
+                <td class="border-r border-black p-1">#</td>
+                <td class="border-r border-black p-1 text-center">X</td>
+                <td class="p-1 text-center">Y</td>
+              </tr>
+              <tr class="border-b border-gray-400">
+                <td class="border-r border-black p-1">1</td>
+                <td class="border-r border-black p-1">341262.3929</td>
+                <td class="p-1">656107.0854</td>
+              </tr>
+              <tr class="border-b border-gray-400">
+                <td class="border-r border-black p-1">2</td>
+                <td class="border-r border-black p-1">341245.5389</td>
+                <td class="p-1">656086.6331</td>
+              </tr>
+              <tr class="border-b border-gray-400">
+                <td class="border-r border-black p-1">3</td>
+                <td class="border-r border-black p-1">341258.5565</td>
+                <td class="p-1">656075.6793</td>
+              </tr>
+              <tr class="border-b border-black">
+                <td class="border-r border-black p-1">4</td>
+                <td class="border-r border-black p-1">341275.5163</td>
+                <td class="p-1">656096.5021</td>
+              </tr>
+            </table>
+
+            <div
+              class="bg-gray-200 font-bold p-1 text-center border-b border-black uppercase"
+            >
+              Borders
+            </div>
+            <table class="w-full">
+              <tr class="border-b border-gray-300">
+                <td class="p-1 font-bold">In the north:</td>
+                <td class="p-1">-waddo</td>
+              </tr>
+              <tr class="border-b border-gray-300">
+                <td class="p-1 font-bold">In the south:</td>
+                <td class="p-1">-saffa</td>
+              </tr>
+              <tr class="border-b border-gray-300">
+                <td class="p-1 font-bold">In the east:</td>
+                <td class="p-1">-fardowso sheekh</td>
+              </tr>
+              <tr class="border-b border-black">
+                <td class="p-1 font-bold">In the west:</td>
+                <td class="p-1">-fiyor</td>
+              </tr>
+            </table>
+            <div
+              class="flex justify-between p-1 px-4 font-bold mt-auto border-t border-black"
+            >
+              <span>ሚዛን:</span>
+              <span>1:500</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <table
+            class="w-full border-collapse border border-black text-[9px] text-center uppercase font-bold"
+          >
+            <tr class="bg-gray-50">
+              <td class="border border-black p-1">Degmada / ወረዳ</td>
+              <td class="border border-black p-1">Xaafada / ቀበሌ</td>
+              <td class="border border-black p-1">Darajada / ደረጃ</td>
+              <td class="border border-black p-1">Badka / ስፋት</td>
+              <td class="border border-black p-1">Adeega / አገልግሎት</td>
+              <td class="border border-black p-1">Lam.Jagada</td>
+              <td class="border border-black p-1">Badka</td>
+            </tr>
+            <tr class="text-blue-900">
+              <td class="border border-black p-2">GODE</td>
+              <td class="border border-black p-2">09</td>
+              <td class="border border-black p-2">Level-2</td>
+              <td class="border border-black p-2">459M2</td>
+              <td class="border border-black p-2">Residence</td>
+              <td class="border border-black p-2">---</td>
+              <td class="border border-black p-2">0.00</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="mt-12 grid grid-cols-3 gap-4 px-2">
+          <div class="text-center">
+            <p class="text-[10px] font-bold uppercase mb-1">
+              Prepared By Eng:
+              <span class="underline">siyad muhumed ahmed</span>
+            </p>
+            <p class="text-[9px] italic">Land tenure management specialist</p>
+            <div class="mt-4 border-t border-black pt-1">
+              <div
+                class="h-8 flex items-center justify-center text-blue-700 italic opacity-50"
+              >
+                Signature
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <p class="text-[10px] font-bold uppercase mb-1">
+              Confirmed by: <span class="underline">Abdirisaq Hasan Osman</span>
+            </p>
+            <p class="text-[9px] italic">Head of land sector</p>
+            <div class="mt-4 border-t border-black pt-1">
+              <div
+                class="h-8 flex items-center justify-center text-blue-700 italic opacity-50"
+              >
+                Signature
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <p class="text-[10px] font-bold uppercase mb-1">
+              Approved by: <span class="underline">mahamed dahir abdulahi</span>
+            </p>
+            <p class="text-[9px] italic text-center leading-tight">
+              የከተማው መሬት ልማትና አስተዳደር የስራ ሂደት መሪ
+            </p>
+            <div class="mt-4 border-t border-black pt-1">
+              <div
+                class="h-8 flex items-center justify-center text-blue-700 italic opacity-50"
+              >
+                Signature
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-auto flex justify-between items-end p-2 border-t border-gray-200"
+        >
+          <div class="text-[8px] text-gray-500 uppercase">
+            Ph No: ___________ | Fax No: ___________ | Post No: ___________
+          </div>
+          <div
+            class="w-12 h-12 border border-black bg-white flex items-center justify-center"
+          >
+            <span class="text-[7px]">QR CODE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
